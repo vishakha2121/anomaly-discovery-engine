@@ -32530,7 +32530,7 @@ Create a .env file and add your Gemini API key (see below).
 Run the server:
 
 bash
-uvicorn app.main:app --reload
+vicorn app.main:app --reload
 (Backend will run on http://127.0.0.1:8000)
 
 Frontend Setup
